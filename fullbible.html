@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Full Bible — BibleGram</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="left">
+      <div class="logo">BibleGram</div>
+      <nav class="nav">
+        <a class="nav-link" href="index.html">Home</a>
+      </nav>
+    </div>
+    <div class="right">
+      <label class="version-label" for="version-select-full">Version</label>
+      <select id="version-select-full"></select>
+    </div>
+  </header>
+
+  <main class="feed" id="full-root">
+    <div id="toc" style="margin-bottom:12px"></div>
+    <div id="bible-content">Loading full bible…</div>
+  </main>
+
+  <script src="fullbible.js" defer></script>
+</body>
+</html>
